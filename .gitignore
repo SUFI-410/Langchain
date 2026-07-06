@@ -17,6 +17,7 @@ build/
 # Virtual environments
 venv/
 .env/
+.venv/
 langchain-tutorial/  # if venv is inside project
 
 # IDE
